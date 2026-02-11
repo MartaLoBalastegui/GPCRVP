@@ -1,30 +1,23 @@
+#####################################################
+# Compute GetContacts for WT MDs                    # 
+#####################################################
+
 #####################################
-# Obtain the Ligand/Gprot-GPCR contacts
-# To do this we need to use GetContacts
-# specifying the GPCR chain and the
-# Gprotein chain and psf xtc files
-# We need to first check if in the
-# PDB the GPCR and the Gprot have 
-# different chain ids, if not change
-# them (check code in drive)
+# To run this file:
+# GetContacts should be installed and its env activated
+# -> Obtain the Ligand/Gprot-GPCR contacts
 
 # Check if GPRC and Gprot have same chain ID
 # if they do set renameChains to True
 
-# We will obtain 6 files file:
+# Edit XXX variables:
+# - Fill in the dictionary with the paths to the topology and trajectory files, and the selections for ligand and Gprot (if needed)
+# - Set renameChains to True if GPCR and Gprot have same chain ID, and specify the VMD selection to select Gprot and the new chain ID to assign
+
+# Outputs:
 # 1) All contacs tsvs, ref and freq
-# 2) Ligand conacts and freqs: protein_state_ligandContacts_ref.tsv and ..._freqs.tsv
+# 2) Ligand contacts and freqs: protein_state_ligandContacts_ref.tsv and ..._freqs.tsv
 # 3) Same for Gprot
-# The contacts freqs will need to edited to obtain 
-# a clean csv
-
-# To run this script:
-
-# !! EDIT variables with XXX !!
-
-# $ source /soft/system/software/Miniconda3/20230719/bin/activate getcontacts
-# $ cd /data/gpcr/mlopez/variants/Obelisk/common/code/modules
-# $ python3 wt_getcontacts.py
 
 #####################################
 
@@ -48,7 +41,7 @@ def main():
     # Step 0: pathing
 
     # XXX Fill in dictionary to compute contacts
-    glp1rdata=  {'active':{'protein':'glp1r',
+    recdata=  {'active':{'protein':'glp1r',
                         'topo':'/data/gpcr/mlopez/variants/Obelisk/GLP1R/data/inputs/9_MDs/structure_6X18_active_edited_new.pdb',
                         'traj':'/DATA/protwis/sites/files/Dynamics/dyn2090/22964_trj_1861.xtc',
                         'gpcrSelector':'chain P',
@@ -56,21 +49,7 @@ def main():
                         }
                 }
     
-    b2ardata=  {
-                # 'active':{'protein':'b2ar',
-                #         'topo':'/data/gpcr/mlopez/variants/Obelisk/B2AR/data/inputs/1_MDs/active/structure_7DHR_active_edited.pdb',
-                #         'traj':'/users/gpcr/daranda/doctorat/3th_simround/simulation_output/production/7DHR/rep_1/output_wrapped.xtc',
-                #         'gpcrSelector':'chain P',
-                #         'ligs':['resname 5FW','chain G'] #ligand, gprot                      
-                #         },
-                 'inactive':{'protein':'b2ar',
-                        'topo':'/data/gpcr/mlopez/variants/Obelisk/B2AR/code/3_inactive_WT_MD/WT_NVT_out/structure.psf',
-                        'traj':'/data/gpcr/mlopez/variants/Obelisk/B2AR/code/3_inactive_WT_MD/WT_NVT_out/nvt.xtc',
-                        'gpcrSelector':'chain P',
-                        'ligs':['resname 5FW'] #only ligand in inactive                
-                        }
-                }
-    toCompute=b2ardata # XXX change to the dic you want to compute
+    toCompute=recdata
     renameChains=False # XXX change to True if GPCR and Gprot have same chain ID
     gprotSelector=''
     if renameChains:

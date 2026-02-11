@@ -4,7 +4,7 @@
 
 #####################################################
 # Marta Lopez-Balastegui
-# 2026-IMIM
+# 2026-UPF-IMIM
 #####################################################
 
 # The precomputed data needed to run this code is:
@@ -12,7 +12,7 @@
 # WT MDs:
 # - The paths of the WT psf and xtc (extracted from GPCRmd entry 1861, 3 reps)
 # - The output of GetContacts for WT (/code/wt_getcontacts.py)    -> for ligand and G-prot contacts
-# - The output from Allovizn for WT  (/code/allos_paths_togdp.py) -> for allosteric network
+# - The output from Alloviz for WT  (/code/allos_paths_togdp.py) -> for allosteric network
 
 # MVs minimizations:
 # - csv file with a FIRST column 'Var' with the MVs to analyse, format A100T
@@ -29,7 +29,6 @@
 
 
 # The output of this script is a pkl and a csv with the features of all the MVs of the set.
-
 
 ######## To run this file:
 # cd /GPCRVP/code
@@ -200,7 +199,7 @@ def get_data_dic(project, receptor):
                  }
     return receptorInfo
 
-#### 1. Subtitution matrix blosum 62 and GPCRtm ####
+#### 1. Subtitution matrix blosum 62 ####
 def blosum62_compute(org, alt, matrix):
     """ Get the blosum62 sustitution value"""  
     print('\n1. Extract Blosum62')    
@@ -210,18 +209,8 @@ def blosum62_compute(org, alt, matrix):
     print_feature(feature)
     return feature
 
-#### 2. Subtitution matrix GPCRtm ####
-def gpcrtm_compute(org,alt,gpcrtmdf):
-    """Get the GPCRtm matrix substitution value"""
-    print('\n2. Extract GPCRtm') 
-    feature=gpcrtmdf.loc[org,alt]
-    if feature=='x':
-        feature=gpcrtmdf.loc[alt,org] 
-    print_feature(feature)
-    return float(feature)
 
-
-#### 3. Helix breaker ####
+#### 2. Helix breaker ####
 def helixBreaker_compute(org, alt):
     """   
     Check if the presence of helix breakers PRO (P) or GLY (G):
@@ -303,7 +292,7 @@ def helixBreaker_compute_old(org, alt, pos, receptor_gpcrmdDic):
     return feature
 
 
-#### 4. Change of charge ####
+#### 3. Change of charge ####
 def changeCharge_compute(org, alt):
     """Compute the difference of charge org-alt"""
     print('\n4. Extract Change of Charge') 
@@ -325,7 +314,7 @@ def changeCharge_compute(org, alt):
     return feature
 
 
-#### 5. Orientation value ####
+#### 4. Orientation value ####
 def is_memebrane_oriented(position, res, u, dist=4.0):
     """Given the sequence position of the residue check if its in contact with the membrane or not"""
     memOriented=False
@@ -433,7 +422,7 @@ def orientation_compute(org, pos, receptor_gpcrmdDic, u):
     return feature
 
 
-#### 6. Location subtitution matrix ####
+#### 5. Location subtitution matrix ####
 def location_compute(org, alt, region, residues, substitution_matrices):
     """With the order of residues and the dictionary with the substitution matrices
     for each region, return the correct value for a susbtitution in a region"""
@@ -449,7 +438,7 @@ def location_compute(org, alt, region, residues, substitution_matrices):
     return feature
 
 
-#### 7. Ligand contact affectation ####
+#### 6.1. Ligand contact affectation ####
 # To do this we need the _ligandContacts_freqs.csv file obtained with GetContacts, check module/ligand_contacts.py
 def filter_contacts(df,chainID):
     """Filter only gpcr contacts with the specified other element (ligand or Gprot)"""
@@ -503,7 +492,7 @@ def ligandContacts_compute(org, pos, gpcrLetter, dfFiltered):
     return feature
 
 
-#### 8. Gprotein contact affectation ####
+#### 6.2 Gprotein contact affectation ####
 # To do this we need the _gProteinContacts_freqs.csv file obtained with GetContacts, 
 # check module/gprotein_contacts.py
 def gprotein_contacts_compute(org, pos, gpcrLetter, dfFiltered):
@@ -517,7 +506,7 @@ def gprotein_contacts_compute(org, pos, gpcrLetter, dfFiltered):
     return feature
 
 
-#### 9. Residue connectivity differences: number of different contacts WT system contacts - Mut system contacts ####
+#### 7. Residue connectivity differences: number of different contacts WT system contacts - Mut system contacts ####
 # For this feature we use the minimized poses of the mutated system -> the getContact files of each system
 def build_list_of_contacts(file_path):
     """From the _freqs.tsv file get all the contacts in a list: set(Column1-colum2). 
@@ -600,7 +589,7 @@ def residue_connectivity_different_compute(mv, contacts,gpcrChain):
     return feature
 
 
-#### 10. Neighbours connectivity affectation ####
+#### 8. Neighbours connectivity affectation ####
 # We need the minimized PDB poses of all the systems
 def protein_residue_from_id(topology, id_list):
     """Transform the mdtraj atom indices to set of residue objects and filter only protein residues"""
@@ -814,7 +803,7 @@ def neighbours_connectivity_compute(mv, no_var_yes_WT_mv, yes_var_no_WT_mv):
     return feature
 
 
-#### 11. Allosteric network affectation ####
+#### 10. Allosteric network affectation ####
 def build_orgXXX(value):
     """From the value type ASN:100 transform it to N100"""
     three_to_one_letter = {
@@ -892,10 +881,9 @@ def allosteric_network_compute(org, pos, resids):
 # MV class 
 #######################
 class MV:
-    def __init__(self, mv, blosum62, gpcrtm, helixBreaker, changeCharge, orientation, location, ligandContacts, gprotContacts, residueDifferentConnectivity, neighbourConnectivity, allostericNetwork):
+    def __init__(self, mv, blosum62, helixBreaker, changeCharge, orientation, location, ligandContacts, gprotContacts, residueDifferentConnectivity, neighbourConnectivity, allostericNetwork):
         self.mv = mv
         self.blosum62 = blosum62
-        self.gpcrtm = gpcrtm
         self.helixBreaker = helixBreaker
         self.changeCharge = changeCharge
         self.orientation = orientation
@@ -907,7 +895,7 @@ class MV:
         self.allostericNetwork = allostericNetwork
 
     def __repr__(self):
-        return (f"MV(mv={self.mv}, blosum62={self.blosum62}, GPCRtm={self.gpcrtm}, "
+        return (f"MV(mv={self.mv}, blosum62={self.blosum62}, "
                 f"helixBreaker={self.helixBreaker}, changeCharge={self.changeCharge}, "
                 f"orientation={self.orientation}, location={self.location}, "
                 f"ligandContacts={self.ligandContacts}, gprotContacts={self.gprotContacts}, "
@@ -997,8 +985,6 @@ def main():
         print(f'Output folder created!  {outputs_path_neig_pkl}')
     
     blosum62matrix = substitution_matrices.load('BLOSUM62')  # Load BLOSUM62 matrix
-    gpcrtmPath=inputs_path+'GPCRtm.csv'
-    gpcrtmdf = pd.read_csv(gpcrtmPath, index_col=0)
     
     dicPath="/DATA/protwis/sites/files/Precomputed/compl_info.json" # read json with all receptor data including gpcrnum correspondence
     with open(dicPath, "r") as f:
@@ -1099,8 +1085,7 @@ def main():
                 org=mv[0]
                 alt=mv[-1]
                 pos=int(mv[1:-1])
-                blosum62 = blosum62_compute(org, alt, blosum62matrix)
-                gpcrtm = gpcrtm_compute(org, alt, gpcrtmdf)
+                blosum62 = blosum62_compute(org, alt, blosum62matrix)                
                 helixBreaker = helixBreaker_compute(org, alt)
                 changeCharge = changeCharge_compute(org, alt)
                 orientation = orientation_compute(org, pos, receptor_gpcrmdDic, u) 
@@ -1113,7 +1098,7 @@ def main():
                 residueDifferentConnectivity = residue_connectivity_different_compute(mv, minContactsDic,minGPCRchain)
                 neighbourConnectivity = neighbours_connectivity_compute(mv, no_var_yes_WT[mv], yes_var_no_WT[mv]) 
                 allostericNetwork = allosteric_network_compute(org, pos, resAllosteric)
-                mv_objects.append(MV(mv, blosum62, gpcrtm, helixBreaker, changeCharge, orientation, location, 
+                mv_objects.append(MV(mv, blosum62, helixBreaker, changeCharge, orientation, location, 
                                     ligandContacts, gprotContacts, residueDifferentConnectivity, neighbourConnectivity, allostericNetwork))
                 count+=1
             except:

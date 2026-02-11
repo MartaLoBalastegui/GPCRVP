@@ -4,46 +4,59 @@
 
 ## Overview
 
-This repository contains code and data for extracting features from GPCR WT MDs and MV minimized poses and running leave-one-out cross-validation (LOOCV) optimization to evaluate variant prediction models. It was used to generate feature tables and predictions for GLP1R training, internal and external datasets.
+This repository contains code and data for extracting GPCR-specific features from WT molecular dynamics simulations (MDs) and MV minimized poses. This features were combined with standalone predictors REVEL and AlphaMissense to build different regression models running leave-one-out cross-validation (LOOCV) optimization to test performance on GLP1R variants. 
+
+The best performing model, GPCRvp, combines GPCR-specific features with REVEL and AlphaMissense. Code to compute GPCRvp predictions on all human GLP1R MVs is also provided. 
 
 ## Repository structure
 
-- `code/` : analysis scripts and notebooks
-  - `extract_features.py` : feature extraction utilities
-  - `allos_paths_togdp.py` : allosteric networks utilities
-  - `wt_getcontacts.py`, `getContacts_of_minimizations.sh` : GetContact analysis tools
-  - `LOOCV_optimization.ipynb` : notebook performing LOOCV optimization and evaluation
 - `data/` : inputs and generated outputs
-  - `inputs/` : source inputs (e.g. `GPCRtm.csv`)
+  - `inputs/` : source inputs (e.g. location substitution matrices)
   - `outputs/` : results and intermediate files (feature tables, predictions)
 
-See the notebook [code/LOOCV_optimization.ipynb](code/LOOCV_optimization.ipynb) for the main analysis workflow and example usage.
+- `code/` : analysis scripts and notebooks
+  - `allosteric_network.py` : for allosteric network feature computation
+  - `ligand_gprot_contacts.py`, `contacts.sh` : for ligad/Gprot and global/local conectivity features computation
+  - `extract_features.py` : final feature extraction utilities
+  - `LOOCV_optimization.ipynb` : notebook performing LOOCV optimization and evaluation of internal and external datasets.
+  - `new_prediction.ipynb` : notebook computing the prediction for human observed GLP1R MVs.
+
+
 
 ## Quick usage
+To compute GPCRvp on a set of mutants:
 
-1. Prepare inputs under `data/inputs/` (e.g., sequence/structure lists and CSVs expected by the scripts).
-2. Run feature extraction (scripts in `code/`) to produce feature CSVs in `data/outputs/`.
-3. Open and run the `LOOCV_optimization.ipynb` notebook to perform model selection and evaluation.
+1. Run WT MDs and minimize mutated poses. 
 
-Example (from repository root):
+2. Obtain required files before feature extraction: `code/allosteric_network.py`, `code/ligand_gprot_contacts.py` and `code/contacts.py`.
 
-```bash
-# Extract features
-python code/extract_features.py
+3. Run feature extraction (`code/extract_features`) to produce table with computed features, saved in `data/outputs/`. `receptorInfo` should be filled in with:
 
-# open the notebook to optimize models
-jupyter lab code/LOOCV_optimization.ipynb
-```
+- The paths of the WT MD's psf and xtc
+- The output of GetContacts for WT (`code/ligand_gprot_contacts.py`)
+- The output from Alloviz for WT  (`code/allosteric_network.py`)
+- CSV file with a first column 'Var' with the MVs to analyse, format A100T
+- The path to the minimized poses for all MVs (format sysminA100T) containing 
+  the output.pdb of each minimized pose 
+- The output of GetContacts for the minimized poses (`code/contacts.sh`)
+- The output path to save the pkl with the MV neighbours computation
+- The output path for the final pkl and csv files where the final features of each MV will be stored
+
+4. Compute new predictions following `code/new_prediction.ipynb` using model optimized in Optimization performed in `code/LOOCV_optimization.ipynb` 
+
+
+
 
 ## Dependencies
-
-Recommended: Python 3.8+ and common data-science packages such as `pandas`, `numpy`, `scikit-learn`, and `jupyter`. If you maintain a `requirements.txt`, install with:
+To run GPCRvp optimization and compute new predictions a conda environment required:
 
 ```bash
-pip install -r requirements.txt
+conda env create -f environment.yml
+conda activate GPCRvp
 ```
 
-## Outputs
+For allosteric network and conectivity features Alloviz (https://github.com/frannerin/AlloViz) and GetContacts (https://github.com/getcontacts/getcontacts) independent repos are required. 
 
-Generated feature tables and predictions are placed under `data/outputs/`, organized by analysis (for example, `extract_features/GLP1R_human/` and LOOCV outputs).
+## Outputs
+Generated feature tables and predictions are placed under `data/outputs/predictions_human.csv`, organized by analysis, ex: human predictions `data/new_prediction/`.
 

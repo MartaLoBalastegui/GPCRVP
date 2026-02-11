@@ -1,0 +1,2374 @@
+,cAMP_surf,Predictor,Score,n_samples,Source,loo_col_used,train_corr,train_n,overall_corr,overall_n,Title
+0,1.0,GPCRfeats_AlphaMissense_REVEL,0.9550202165612176,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+1,1.0,GPCRfeats_AlphaMissense_REVEL,0.764945419660783,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+2,1.0,GPCRfeats_AlphaMissense_REVEL,0.9682832744801332,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+3,1.0,GPCRfeats_AlphaMissense_REVEL,0.8823298552864713,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+4,0.932980107,GPCRfeats_AlphaMissense_REVEL,0.7819215538983944,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+5,0.64317580125,GPCRfeats_AlphaMissense_REVEL,1.0,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+6,0.80081735825,GPCRfeats_AlphaMissense_REVEL,0.6688559412306269,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+7,0.818953909,GPCRfeats_AlphaMissense_REVEL,0.6363924672192682,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+8,0.71430320575,GPCRfeats_AlphaMissense_REVEL,0.6555069330124476,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+9,0.771472641,GPCRfeats_AlphaMissense_REVEL,0.5401056123330659,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+10,0.57065287725,GPCRfeats_AlphaMissense_REVEL,0.369883273657066,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+11,0.59271135725,GPCRfeats_AlphaMissense_REVEL,0.6128739479252846,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+12,0.5055466525,GPCRfeats_AlphaMissense_REVEL,0.2539458294580355,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+13,0.67490313575,GPCRfeats_AlphaMissense_REVEL,0.6331144592886356,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+14,0.508283512,GPCRfeats_AlphaMissense_REVEL,0.594437369001768,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+15,0.447190945,GPCRfeats_AlphaMissense_REVEL,0.4550052296688296,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+16,0.6310905475,GPCRfeats_AlphaMissense_REVEL,0.5918081123948638,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+17,0.511087702,GPCRfeats_AlphaMissense_REVEL,0.413210193669094,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+18,0.2401711365,GPCRfeats_AlphaMissense_REVEL,0.1488963901471583,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+19,0.57661739425,GPCRfeats_AlphaMissense_REVEL,0.361430622608693,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+20,0.4817224425,GPCRfeats_AlphaMissense_REVEL,0.4531443479687693,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+21,0.507980829,GPCRfeats_AlphaMissense_REVEL,0.6783449917554609,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+22,0.51856438,GPCRfeats_AlphaMissense_REVEL,0.4816329394418819,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+23,0.36244493375,GPCRfeats_AlphaMissense_REVEL,0.3455755033898423,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+24,0.338487288,GPCRfeats_AlphaMissense_REVEL,0.1567181204608712,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+25,0.31392125225,GPCRfeats_AlphaMissense_REVEL,0.2240457665977717,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+26,0.306297436,GPCRfeats_AlphaMissense_REVEL,0.4698802353995838,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+27,0.378623231,GPCRfeats_AlphaMissense_REVEL,0.0855362272350024,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+28,0.1980379705,GPCRfeats_AlphaMissense_REVEL,0.1233848033304707,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+29,0.2641635725,GPCRfeats_AlphaMissense_REVEL,0.2159540226306679,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+30,0.0646990385,GPCRfeats_AlphaMissense_REVEL,0.0141484835911228,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+31,0.2441600865,GPCRfeats_AlphaMissense_REVEL,0.2095578304950385,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+32,0.19263628975,GPCRfeats_AlphaMissense_REVEL,0.2118664556108544,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+33,0.3215963755,GPCRfeats_AlphaMissense_REVEL,0.2256996717780741,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+34,0.274485224999999,GPCRfeats_AlphaMissense_REVEL,0.2568692430468769,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+35,0.17635590975,GPCRfeats_AlphaMissense_REVEL,0.1601561414606638,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+36,0.3064983195,GPCRfeats_AlphaMissense_REVEL,0.237243241233803,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+37,0.13133355275,GPCRfeats_AlphaMissense_REVEL,0.0991953571826576,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+38,0.32603148125,GPCRfeats_AlphaMissense_REVEL,0.49017011637434,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+39,0.1869586635,GPCRfeats_AlphaMissense_REVEL,0.1270331200325673,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+40,0.164835799,GPCRfeats_AlphaMissense_REVEL,0.3822001288765621,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+41,0.18996712975,GPCRfeats_AlphaMissense_REVEL,0.1961727269473114,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+42,0.1165461185,GPCRfeats_AlphaMissense_REVEL,0.0,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+43,0.25463053275,GPCRfeats_AlphaMissense_REVEL,0.2717013778200854,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+44,0.14007496125,GPCRfeats_AlphaMissense_REVEL,0.4003638037541438,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+45,0.15369913325,GPCRfeats_AlphaMissense_REVEL,0.2448424693130657,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+46,0.158829677,GPCRfeats_AlphaMissense_REVEL,0.06569673103928,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+47,0.09759407725,GPCRfeats_AlphaMissense_REVEL,0.2237261182483375,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+48,0.094123324,GPCRfeats_AlphaMissense_REVEL,0.1463746890659823,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+49,0.07075991775,GPCRfeats_AlphaMissense_REVEL,0.0222444654232109,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+50,0.0904265835,GPCRfeats_AlphaMissense_REVEL,0.0976046433140846,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+51,0.11555611275,GPCRfeats_AlphaMissense_REVEL,0.1604726324757022,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+52,0.18147196875,GPCRfeats_AlphaMissense_REVEL,0.3928132799581174,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+53,0.03996871875,GPCRfeats_AlphaMissense_REVEL,0.2968001472106919,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+54,0.10577585875,GPCRfeats_AlphaMissense_REVEL,0.3099430090465327,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+55,0.09311568625,GPCRfeats_AlphaMissense_REVEL,0.0491088446569616,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+56,0.06955765,GPCRfeats_AlphaMissense_REVEL,0.2142805536182424,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+57,0.0808561805,GPCRfeats_AlphaMissense_REVEL,0.4280704406552292,58,merged,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+58,1.0,GPCRfeats_REVEL,0.9211288047494832,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+59,1.0,GPCRfeats_REVEL,0.7015359128983857,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+60,1.0,GPCRfeats_REVEL,0.9296409870652949,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+61,1.0,GPCRfeats_REVEL,0.9045443219819596,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+62,0.932980107,GPCRfeats_REVEL,0.7427032122748553,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+63,0.64317580125,GPCRfeats_REVEL,1.0,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+64,0.80081735825,GPCRfeats_REVEL,0.5817148588443143,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+65,0.818953909,GPCRfeats_REVEL,0.5703949215708795,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+66,0.71430320575,GPCRfeats_REVEL,0.6113362430261315,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+67,0.771472641,GPCRfeats_REVEL,0.5155963114862446,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+68,0.57065287725,GPCRfeats_REVEL,0.4218235527139941,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+69,0.59271135725,GPCRfeats_REVEL,0.6414672376200341,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+70,0.5055466525,GPCRfeats_REVEL,0.2568188406397801,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+71,0.67490313575,GPCRfeats_REVEL,0.6316475839913273,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+72,0.508283512,GPCRfeats_REVEL,0.5838705562506344,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+73,0.447190945,GPCRfeats_REVEL,0.5029472800635629,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+74,0.6310905475,GPCRfeats_REVEL,0.5528983105261337,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+75,0.511087702,GPCRfeats_REVEL,0.3243789813620861,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+76,0.2401711365,GPCRfeats_REVEL,0.1688796607813158,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+77,0.57661739425,GPCRfeats_REVEL,0.3479952255090534,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+78,0.4817224425,GPCRfeats_REVEL,0.4140995359290057,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+79,0.507980829,GPCRfeats_REVEL,0.6461960900106823,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+80,0.51856438,GPCRfeats_REVEL,0.527941409781924,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+81,0.36244493375,GPCRfeats_REVEL,0.3785062086938139,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+82,0.338487288,GPCRfeats_REVEL,0.2376955188093568,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+83,0.31392125225,GPCRfeats_REVEL,0.2894859373960599,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+84,0.306297436,GPCRfeats_REVEL,0.4119826518820062,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+85,0.378623231,GPCRfeats_REVEL,0.1251694487347144,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+86,0.1980379705,GPCRfeats_REVEL,0.1317934504218194,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+87,0.2641635725,GPCRfeats_REVEL,0.1752013501113518,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+88,0.0646990385,GPCRfeats_REVEL,0.0195972369231118,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+89,0.2441600865,GPCRfeats_REVEL,0.1764914405362664,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+90,0.19263628975,GPCRfeats_REVEL,0.1992095326273716,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+91,0.3215963755,GPCRfeats_REVEL,0.2484855124201776,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+92,0.274485224999999,GPCRfeats_REVEL,0.2918085092029673,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+93,0.17635590975,GPCRfeats_REVEL,0.1878345238259828,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+94,0.3064983195,GPCRfeats_REVEL,0.2290034075876214,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+95,0.13133355275,GPCRfeats_REVEL,0.1043882246695065,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+96,0.32603148125,GPCRfeats_REVEL,0.5028766140949376,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+97,0.1869586635,GPCRfeats_REVEL,0.1606472277141515,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+98,0.164835799,GPCRfeats_REVEL,0.4101697268719484,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+99,0.18996712975,GPCRfeats_REVEL,0.2386300000994292,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+100,0.1165461185,GPCRfeats_REVEL,0.0,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+101,0.25463053275,GPCRfeats_REVEL,0.3073104201709886,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+102,0.14007496125,GPCRfeats_REVEL,0.4489593829135564,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+103,0.15369913325,GPCRfeats_REVEL,0.1365484895287794,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+104,0.158829677,GPCRfeats_REVEL,0.0411815363145868,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+105,0.09759407725,GPCRfeats_REVEL,0.2215079360609304,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+106,0.094123324,GPCRfeats_REVEL,0.1702116968182858,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+107,0.07075991775,GPCRfeats_REVEL,0.0717175120857497,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+108,0.0904265835,GPCRfeats_REVEL,0.1435023477918191,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+109,0.11555611275,GPCRfeats_REVEL,0.1963510003194224,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+110,0.18147196875,GPCRfeats_REVEL,0.3957160706995734,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+111,0.03996871875,GPCRfeats_REVEL,0.2889775211138841,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+112,0.10577585875,GPCRfeats_REVEL,0.3719401305446478,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+113,0.09311568625,GPCRfeats_REVEL,0.0601323673665777,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+114,0.06955765,GPCRfeats_REVEL,0.2127110738462812,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+115,0.0808561805,GPCRfeats_REVEL,0.3110271150377754,58,merged,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+116,1.0,GPCRfeats_AlphaMissense,0.9406011455665018,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+117,1.0,GPCRfeats_AlphaMissense,0.7610489380657457,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+118,1.0,GPCRfeats_AlphaMissense,1.0,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+119,1.0,GPCRfeats_AlphaMissense,0.8007825486580152,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+120,0.932980107,GPCRfeats_AlphaMissense,0.8262082886916455,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+121,0.64317580125,GPCRfeats_AlphaMissense,0.9549071087264268,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+122,0.80081735825,GPCRfeats_AlphaMissense,0.7384532625165846,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+123,0.818953909,GPCRfeats_AlphaMissense,0.7484968348755382,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+124,0.71430320575,GPCRfeats_AlphaMissense,0.658089326031903,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+125,0.771472641,GPCRfeats_AlphaMissense,0.5643606259668418,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+126,0.57065287725,GPCRfeats_AlphaMissense,0.2520320862664649,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+127,0.59271135725,GPCRfeats_AlphaMissense,0.4930949483907644,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+128,0.5055466525,GPCRfeats_AlphaMissense,0.264716664561519,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+129,0.67490313575,GPCRfeats_AlphaMissense,0.6192680836622565,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+130,0.508283512,GPCRfeats_AlphaMissense,0.5822527646939929,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+131,0.447190945,GPCRfeats_AlphaMissense,0.3102492291102063,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+132,0.6310905475,GPCRfeats_AlphaMissense,0.606406176041936,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+133,0.511087702,GPCRfeats_AlphaMissense,0.4652452831823855,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+134,0.2401711365,GPCRfeats_AlphaMissense,0.1048808612711568,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+135,0.57661739425,GPCRfeats_AlphaMissense,0.3395282822103016,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+136,0.4817224425,GPCRfeats_AlphaMissense,0.5123440327267711,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+137,0.507980829,GPCRfeats_AlphaMissense,0.6687104360495261,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+138,0.51856438,GPCRfeats_AlphaMissense,0.3584251342577285,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+139,0.36244493375,GPCRfeats_AlphaMissense,0.3160840284823493,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+140,0.338487288,GPCRfeats_AlphaMissense,0.0140320271650252,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+141,0.31392125225,GPCRfeats_AlphaMissense,0.1704658285231388,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+142,0.306297436,GPCRfeats_AlphaMissense,0.5313251806969984,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+143,0.378623231,GPCRfeats_AlphaMissense,0.0225868690054123,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+144,0.1980379705,GPCRfeats_AlphaMissense,0.1461575584156974,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+145,0.2641635725,GPCRfeats_AlphaMissense,0.2350292173185098,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+146,0.0646990385,GPCRfeats_AlphaMissense,0.021074122582417,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+147,0.2441600865,GPCRfeats_AlphaMissense,0.2778900912420869,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+148,0.19263628975,GPCRfeats_AlphaMissense,0.2216931090801447,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+149,0.3215963755,GPCRfeats_AlphaMissense,0.2423792505069502,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+150,0.274485224999999,GPCRfeats_AlphaMissense,0.2408842953037551,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+151,0.17635590975,GPCRfeats_AlphaMissense,0.1640111370679551,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+152,0.3064983195,GPCRfeats_AlphaMissense,0.2686811034631618,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+153,0.13133355275,GPCRfeats_AlphaMissense,0.153421912106988,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+154,0.32603148125,GPCRfeats_AlphaMissense,0.3914832972897258,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+155,0.1869586635,GPCRfeats_AlphaMissense,0.0994214671663189,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+156,0.164835799,GPCRfeats_AlphaMissense,0.3759850223897237,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+157,0.18996712975,GPCRfeats_AlphaMissense,0.1488179055733787,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+158,0.1165461185,GPCRfeats_AlphaMissense,0.0189354121223202,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+159,0.25463053275,GPCRfeats_AlphaMissense,0.195767765210191,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+160,0.14007496125,GPCRfeats_AlphaMissense,0.3663176424597445,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+161,0.15369913325,GPCRfeats_AlphaMissense,0.3368208156303639,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+162,0.158829677,GPCRfeats_AlphaMissense,0.1095755915494181,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+163,0.09759407725,GPCRfeats_AlphaMissense,0.2627141664975952,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+164,0.094123324,GPCRfeats_AlphaMissense,0.1619542351373565,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+165,0.07075991775,GPCRfeats_AlphaMissense,0.0,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+166,0.0904265835,GPCRfeats_AlphaMissense,0.0221695596473446,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+167,0.11555611275,GPCRfeats_AlphaMissense,0.1735409976455857,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+168,0.18147196875,GPCRfeats_AlphaMissense,0.4306927143302109,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+169,0.03996871875,GPCRfeats_AlphaMissense,0.2731786511317429,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+170,0.10577585875,GPCRfeats_AlphaMissense,0.221107836643448,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+171,0.09311568625,GPCRfeats_AlphaMissense,0.0773562348584911,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+172,0.06955765,GPCRfeats_AlphaMissense,0.2222643525932877,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+173,0.0808561805,GPCRfeats_AlphaMissense,0.4744807401229349,58,merged,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+174,1.0,AlphaMissense,0.9905,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+175,1.0,AlphaMissense,0.9536,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+176,1.0,AlphaMissense,0.9224,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+177,1.0,AlphaMissense,0.9234,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+178,0.932980107,AlphaMissense,0.9188,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+179,0.64317580125,AlphaMissense,0.9521,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+180,0.80081735825,AlphaMissense,0.9598,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+181,0.818953909,AlphaMissense,0.8013,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+182,0.71430320575,AlphaMissense,0.9801,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+183,0.771472641,AlphaMissense,0.7103,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+184,0.57065287725,AlphaMissense,0.3083,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+185,0.59271135725,AlphaMissense,0.5947,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+186,0.5055466525,AlphaMissense,0.2831,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+187,0.67490313575,AlphaMissense,0.6818,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+188,0.508283512,AlphaMissense,0.7446,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+189,0.447190945,AlphaMissense,0.4895,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+190,0.6310905475,AlphaMissense,0.6676,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+191,0.511087702,AlphaMissense,0.8914,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+192,0.2401711365,AlphaMissense,0.0958,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+193,0.57661739425,AlphaMissense,0.439,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+194,0.4817224425,AlphaMissense,0.7007,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+195,0.507980829,AlphaMissense,0.8261,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+196,0.51856438,AlphaMissense,0.4732,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+197,0.36244493375,AlphaMissense,0.1501,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+198,0.338487288,AlphaMissense,0.096,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+199,0.31392125225,AlphaMissense,0.1149,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+200,0.306297436,AlphaMissense,0.7942,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+201,0.378623231,AlphaMissense,0.1124,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+202,0.1980379705,AlphaMissense,0.0683,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+203,0.2641635725,AlphaMissense,0.3453,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+204,0.0646990385,AlphaMissense,0.1095,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+205,0.2441600865,AlphaMissense,0.1097,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+206,0.19263628975,AlphaMissense,0.4245,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+207,0.3215963755,AlphaMissense,0.0784,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+208,0.274485224999999,AlphaMissense,0.1803,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+209,0.17635590975,AlphaMissense,0.1005,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+210,0.3064983195,AlphaMissense,0.2907,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+211,0.13133355275,AlphaMissense,0.0802,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+212,0.32603148125,AlphaMissense,0.5386,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+213,0.1869586635,AlphaMissense,0.1901,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+214,0.164835799,AlphaMissense,0.3006,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+215,0.18996712975,AlphaMissense,0.0734,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+216,0.1165461185,AlphaMissense,0.1054,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+217,0.25463053275,AlphaMissense,0.3748,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+218,0.14007496125,AlphaMissense,0.2464,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+219,0.15369913325,AlphaMissense,0.7148,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+220,0.158829677,AlphaMissense,0.1048,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+221,0.09759407725,AlphaMissense,0.1049,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+222,0.094123324,AlphaMissense,0.0861,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+223,0.07075991775,AlphaMissense,0.0691,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+224,0.0904265835,AlphaMissense,0.1116,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+225,0.11555611275,AlphaMissense,0.0512,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+226,0.18147196875,AlphaMissense,0.296,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+227,0.03996871875,AlphaMissense,0.5232,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+228,0.10577585875,AlphaMissense,0.1995,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+229,0.09311568625,AlphaMissense,0.1478,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+230,0.06955765,AlphaMissense,0.2142,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+231,0.0808561805,AlphaMissense,0.9787,58,merged,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+232,1.0,GPCRfeats,0.8382971443766185,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+233,1.0,GPCRfeats,0.4866855186956903,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+234,1.0,GPCRfeats,1.0,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+235,1.0,GPCRfeats,0.7914919348989798,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+236,0.932980107,GPCRfeats,0.8610237825943837,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+237,0.64317580125,GPCRfeats,0.9893629911856175,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+238,0.80081735825,GPCRfeats,0.5308006215080825,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+239,0.818953909,GPCRfeats,0.7754715388943862,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+240,0.71430320575,GPCRfeats,0.4837566016322193,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+241,0.771472641,GPCRfeats,0.576914023689741,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+242,0.57065287725,GPCRfeats,0.1944070127181922,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+243,0.59271135725,GPCRfeats,0.3659514884619806,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+244,0.5055466525,GPCRfeats,0.2841097589046428,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+245,0.67490313575,GPCRfeats,0.6205033676945331,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+246,0.508283512,GPCRfeats,0.576914023689741,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+247,0.447190945,GPCRfeats,0.1808618688747058,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+248,0.6310905475,GPCRfeats,0.4782779612246104,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+249,0.511087702,GPCRfeats,0.1473629928423291,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+250,0.2401711365,GPCRfeats,0.0470440198758631,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+251,0.57661739425,GPCRfeats,0.2025757597910475,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+252,0.4817224425,GPCRfeats,0.4837566016322193,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+253,0.507980829,GPCRfeats,0.5308006215080825,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+254,0.51856438,GPCRfeats,0.2757022014335629,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+255,0.36244493375,GPCRfeats,0.3969827725092397,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+256,0.338487288,GPCRfeats,0.0,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+257,0.31392125225,GPCRfeats,0.3363936087898902,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+258,0.306297436,GPCRfeats,0.4179276079034855,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+259,0.378623231,GPCRfeats,0.0,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+260,0.1980379705,GPCRfeats,0.2025757597910475,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+261,0.2641635725,GPCRfeats,0.0470440198758631,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+262,0.0646990385,GPCRfeats,0.0,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+263,0.2441600865,GPCRfeats,0.2732453540290283,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+264,0.19263628975,GPCRfeats,0.1473629928423291,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+265,0.3215963755,GPCRfeats,0.3834376286657533,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+266,0.274485224999999,GPCRfeats,0.3499387526333766,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+267,0.17635590975,GPCRfeats,0.2757022014335629,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+268,0.3064983195,GPCRfeats,0.2841097589046428,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+269,0.13133355275,GPCRfeats,0.2757022014335629,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+270,0.32603148125,GPCRfeats,0.2025757597910475,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+271,0.1869586635,GPCRfeats,0.1473629928423291,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+272,0.164835799,GPCRfeats,0.5133144813043098,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+273,0.18996712975,GPCRfeats,0.2025757597910475,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+274,0.1165461185,GPCRfeats,0.0,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+275,0.25463053275,GPCRfeats,0.1473629928423291,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+276,0.14007496125,GPCRfeats,0.5308006215080825,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+277,0.15369913325,GPCRfeats,0.0,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+278,0.158829677,GPCRfeats,0.0470440198758631,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+279,0.09759407725,GPCRfeats,0.3311537787805059,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+280,0.094123324,GPCRfeats,0.2841097589046428,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+281,0.07075991775,GPCRfeats,0.1338178489988427,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+282,0.0904265835,GPCRfeats,0.0,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+283,0.11555611275,GPCRfeats,0.3499387526333766,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+284,0.18147196875,GPCRfeats,0.5625949429430555,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+285,0.03996871875,GPCRfeats,0.1473629928423291,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+286,0.10577585875,GPCRfeats,0.2841097589046428,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+287,0.09311568625,GPCRfeats,0.1473629928423291,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+288,0.06955765,GPCRfeats,0.2025757597910475,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+289,0.0808561805,GPCRfeats,0.0,58,merged,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+290,1.0,REVEL,0.799,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+291,1.0,REVEL,0.628,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+292,1.0,REVEL,0.567,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+293,1.0,REVEL,0.879,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+294,0.932980107,REVEL,0.648,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+295,0.64317580125,REVEL,0.916,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+296,0.80081735825,REVEL,0.53,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+297,0.818953909,REVEL,0.306,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+298,0.71430320575,REVEL,0.632,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+299,0.771472641,REVEL,0.576,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+300,0.57065287725,REVEL,0.627,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+301,0.59271135725,REVEL,0.698,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+302,0.5055466525,REVEL,0.179,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+303,0.67490313575,REVEL,0.422,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+304,0.508283512,REVEL,0.684,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+305,0.447190945,REVEL,0.705,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+306,0.6310905475,REVEL,0.496,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+307,0.511087702,REVEL,0.528,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+308,0.2401711365,REVEL,0.272,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+309,0.57661739425,REVEL,0.356,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+310,0.4817224425,REVEL,0.32,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+311,0.507980829,REVEL,0.632,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+312,0.51856438,REVEL,0.711,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+313,0.36244493375,REVEL,0.304,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+314,0.338487288,REVEL,0.436,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+315,0.31392125225,REVEL,0.168,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+316,0.306297436,REVEL,0.329,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+317,0.378623231,REVEL,0.258,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+318,0.1980379705,REVEL,0.014,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+319,0.2641635725,REVEL,0.282,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+320,0.0646990385,REVEL,0.091,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+321,0.2441600865,REVEL,0.1,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+322,0.19263628975,REVEL,0.33,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+323,0.3215963755,REVEL,0.048,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+324,0.274485224999999,REVEL,0.222,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+325,0.17635590975,REVEL,0.173,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+326,0.3064983195,REVEL,0.135,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+327,0.13133355275,REVEL,0.041,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+328,0.32603148125,REVEL,0.601,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+329,0.1869586635,REVEL,0.269,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+330,0.164835799,REVEL,0.287,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+331,0.18996712975,REVEL,0.183,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+332,0.1165461185,REVEL,0.06,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+333,0.25463053275,REVEL,0.501,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+334,0.14007496125,REVEL,0.32,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+335,0.15369913325,REVEL,0.276,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+336,0.158829677,REVEL,0.07,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+337,0.09759407725,REVEL,0.068,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+338,0.094123324,REVEL,0.042,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+339,0.07075991775,REVEL,0.078,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+340,0.0904265835,REVEL,0.287,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+341,0.11555611275,REVEL,0.071,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+342,0.18147196875,REVEL,0.152,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+343,0.03996871875,REVEL,0.472,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+344,0.09311568625,REVEL,0.11,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+345,0.06955765,REVEL,0.142,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+346,0.0808561805,REVEL,0.552,57,merged,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+347,1.0,PolyPhen2,1.0,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+348,1.0,PolyPhen2,0.786,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+349,1.0,PolyPhen2,0.997,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+350,0.932980107,PolyPhen2,1.0,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+351,0.64317580125,PolyPhen2,0.998,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+352,0.80081735825,PolyPhen2,0.989,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+353,0.818953909,PolyPhen2,0.866,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+354,0.71430320575,PolyPhen2,0.992,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+355,0.771472641,PolyPhen2,0.999,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+356,0.57065287725,PolyPhen2,0.936,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+357,0.59271135725,PolyPhen2,0.998,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+358,0.5055466525,PolyPhen2,0.403,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+359,0.67490313575,PolyPhen2,0.997,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+360,0.508283512,PolyPhen2,0.999,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+361,0.447190945,PolyPhen2,0.999,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+362,0.6310905475,PolyPhen2,0.999,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+363,0.511087702,PolyPhen2,0.84,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+364,0.2401711365,PolyPhen2,0.62,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+365,0.57661739425,PolyPhen2,0.93,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+366,0.4817224425,PolyPhen2,0.716,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+367,0.507980829,PolyPhen2,1.0,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+368,0.51856438,PolyPhen2,0.867,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+369,0.36244493375,PolyPhen2,0.02,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+370,0.338487288,PolyPhen2,0.131,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+371,0.31392125225,PolyPhen2,0.18,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+372,0.306297436,PolyPhen2,0.772,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+373,0.378623231,PolyPhen2,0.742,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+374,0.1980379705,PolyPhen2,0.02,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+375,0.2641635725,PolyPhen2,0.989,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+376,0.0646990385,PolyPhen2,0.096,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+377,0.2441600865,PolyPhen2,0.381,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+378,0.19263628975,PolyPhen2,0.948,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+379,0.3215963755,PolyPhen2,0.006,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+380,0.274485224999999,PolyPhen2,0.89,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+381,0.17635590975,PolyPhen2,0.003,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+382,0.3064983195,PolyPhen2,0.76,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+383,0.13133355275,PolyPhen2,0.0,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+384,0.32603148125,PolyPhen2,0.969,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+385,0.1869586635,PolyPhen2,0.009,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+386,0.164835799,PolyPhen2,0.729,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+387,0.18996712975,PolyPhen2,0.018,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+388,0.1165461185,PolyPhen2,0.068,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+389,0.25463053275,PolyPhen2,0.17,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+390,0.14007496125,PolyPhen2,0.999,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+391,0.158829677,PolyPhen2,0.013,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+392,0.09759407725,PolyPhen2,0.265,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+393,0.094123324,PolyPhen2,0.102,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+394,0.07075991775,PolyPhen2,0.003,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+395,0.0904265835,PolyPhen2,0.819,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+396,0.03996871875,PolyPhen2,0.981,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+397,0.10577585875,PolyPhen2,0.862,51,merged,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+398,1.0,CADD_PHRED,0.6685564762320104,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+399,1.0,CADD_PHRED,0.7775839511556911,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+400,1.0,CADD_PHRED,0.7470562581770606,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+401,0.932980107,CADD_PHRED,0.6249454862625381,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+402,0.64317580125,CADD_PHRED,0.9127780200610554,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+403,0.80081735825,CADD_PHRED,0.7426951591801134,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+404,0.818953909,CADD_PHRED,0.7296118621892718,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+405,0.71430320575,CADD_PHRED,0.7775839511556911,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+406,0.771472641,CADD_PHRED,1.0,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+407,0.57065287725,CADD_PHRED,0.6162232882686437,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+408,0.59271135725,CADD_PHRED,0.71652856519843,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+409,0.5055466525,CADD_PHRED,0.6467509812472743,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+410,0.67490313575,CADD_PHRED,0.9563890100305277,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+411,0.508283512,CADD_PHRED,0.9563890100305277,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+412,0.447190945,CADD_PHRED,1.0,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+413,0.6310905475,CADD_PHRED,0.5900566942869604,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+414,0.511087702,CADD_PHRED,0.869167030091583,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+415,0.2401711365,CADD_PHRED,0.3589184474487571,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+416,0.57661739425,CADD_PHRED,1.0,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+417,0.4817224425,CADD_PHRED,0.869167030091583,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+418,0.507980829,CADD_PHRED,0.9563890100305277,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+419,0.51856438,CADD_PHRED,0.7557784561709551,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+420,0.36244493375,CADD_PHRED,0.5333624073266463,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+421,0.338487288,CADD_PHRED,0.6641953772350633,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+422,0.31392125225,CADD_PHRED,0.5028347143480157,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+423,0.306297436,CADD_PHRED,0.5202791103358047,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+424,0.378623231,CADD_PHRED,0.5202791103358047,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+425,0.1980379705,CADD_PHRED,0.14260793720017442,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+426,0.2641635725,CADD_PHRED,0.36327954644570426,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+427,0.0646990385,CADD_PHRED,0.5333624073266463,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+428,0.2441600865,CADD_PHRED,0.4984736153510685,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+429,0.19263628975,CADD_PHRED,0.563890100305277,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+430,0.3215963755,CADD_PHRED,0.37636284343654597,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+431,0.274485224999999,CADD_PHRED,0.7514173571740079,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+432,0.17635590975,CADD_PHRED,0.0,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+433,0.3064983195,CADD_PHRED,0.7383340601831662,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+434,0.13133355275,CADD_PHRED,0.16092455298735278,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+435,0.32603148125,CADD_PHRED,0.7121674662014827,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+436,0.1869586635,CADD_PHRED,0.5333624073266463,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+437,0.164835799,CADD_PHRED,0.6860008722197994,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+438,0.18996712975,CADD_PHRED,0.2603576101177496,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+439,0.1165461185,CADD_PHRED,0.3676406454426515,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+440,0.25463053275,CADD_PHRED,0.620584387265591,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+441,0.14007496125,CADD_PHRED,0.9563890100305277,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+442,0.158829677,CADD_PHRED,0.4941125163541212,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+443,0.09759407725,CADD_PHRED,0.4592237243785435,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+444,0.094123324,CADD_PHRED,0.44177932839075446,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+445,0.07075991775,CADD_PHRED,0.1853467073702573,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+446,0.0904265835,CADD_PHRED,0.3720017444395988,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+447,0.03996871875,CADD_PHRED,0.6990841692106411,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+448,0.10577585875,CADD_PHRED,0.7296118621892718,51,merged,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+449,1.0,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+450,1.0,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+451,1.0,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+452,0.932980107,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+453,0.64317580125,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+454,0.80081735825,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+455,0.818953909,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+456,0.71430320575,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+457,0.771472641,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+458,0.57065287725,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+459,0.59271135725,SIFT,0.01,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+460,0.5055466525,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+461,0.67490313575,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+462,0.508283512,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+463,0.447190945,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+464,0.6310905475,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+465,0.511087702,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+466,0.2401711365,SIFT,0.06,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+467,0.57661739425,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+468,0.4817224425,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+469,0.507980829,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+470,0.51856438,SIFT,0.01,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+471,0.36244493375,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+472,0.338487288,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+473,0.31392125225,SIFT,0.52,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+474,0.306297436,SIFT,0.07,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+475,0.378623231,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+476,0.1980379705,SIFT,0.32,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+477,0.2641635725,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+478,0.0646990385,SIFT,0.05,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+479,0.2441600865,SIFT,0.03,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+480,0.19263628975,SIFT,0.05,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+481,0.3215963755,SIFT,0.14,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+482,0.274485224999999,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+483,0.17635590975,SIFT,0.13,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+484,0.3064983195,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+485,0.13133355275,SIFT,0.53,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+486,0.32603148125,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+487,0.1869586635,SIFT,0.06,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+488,0.164835799,SIFT,0.01,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+489,0.18996712975,SIFT,1.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+490,0.1165461185,SIFT,0.54,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+491,0.25463053275,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+492,0.14007496125,SIFT,0.0,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+493,0.158829677,SIFT,0.02,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+494,0.09759407725,SIFT,0.27,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+495,0.094123324,SIFT,0.91,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+496,0.07075991775,SIFT,0.29,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+497,0.0904265835,SIFT,0.19,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+498,0.03996871875,SIFT,0.02,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+499,0.10577585875,SIFT,0.01,51,merged,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+500,0.550717735591581,GPCRfeats_AlphaMissense_REVEL,0.734157624410149,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+501,0.832032587999986,GPCRfeats_AlphaMissense_REVEL,0.7650522822663447,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+502,0.401717975403719,GPCRfeats_AlphaMissense_REVEL,0.4769589774256805,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+503,0.240453904285509,GPCRfeats_AlphaMissense_REVEL,0.6814677701840172,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+504,0.357451432620048,GPCRfeats_AlphaMissense_REVEL,0.7639946794288388,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+505,0.11854654875461,GPCRfeats_AlphaMissense_REVEL,0.38740490188115223,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+506,0.171453215220112,GPCRfeats_AlphaMissense_REVEL,0.5179792054524164,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+507,0.217998363302301,GPCRfeats_AlphaMissense_REVEL,0.35541689018627215,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+508,0.108647000453015,GPCRfeats_AlphaMissense_REVEL,0.3280451215108243,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+509,0.0135500157530303,GPCRfeats_AlphaMissense_REVEL,0.19944565267410663,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+510,0.371794241028635,GPCRfeats_AlphaMissense_REVEL,0.2853129306716017,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+511,0.177248629762639,GPCRfeats_AlphaMissense_REVEL,0.3196041460995947,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+512,0.421620670029755,GPCRfeats_AlphaMissense_REVEL,0.4034661635523518,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+513,0.140465744366657,GPCRfeats_AlphaMissense_REVEL,0.5161055082102113,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+514,0.443960845774636,GPCRfeats_AlphaMissense_REVEL,0.5222244960557806,58,test,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+515,0.550717735591581,GPCRfeats_REVEL,0.5917449351431568,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+516,0.832032587999986,GPCRfeats_REVEL,0.6786837102057638,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+517,0.401717975403719,GPCRfeats_REVEL,0.355031264723185,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+518,0.240453904285509,GPCRfeats_REVEL,0.5732142401083791,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+519,0.357451432620048,GPCRfeats_REVEL,0.6786837102057638,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+520,0.11854654875461,GPCRfeats_REVEL,0.2756256547537315,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+521,0.171453215220112,GPCRfeats_REVEL,0.42894809710317383,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+522,0.217998363302301,GPCRfeats_REVEL,0.2193285596909574,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+523,0.108647000453015,GPCRfeats_REVEL,0.2193285596909574,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+524,0.0135500157530303,GPCRfeats_REVEL,0.2193285596909574,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+525,0.371794241028635,GPCRfeats_REVEL,0.2193285596909574,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+526,0.177248629762639,GPCRfeats_REVEL,0.27135872532943345,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+527,0.421620670029755,GPCRfeats_REVEL,0.37250575459844887,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+528,0.140465744366657,GPCRfeats_REVEL,0.4009192965484753,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+529,0.443960845774636,GPCRfeats_REVEL,0.4009192965484753,58,test,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+530,0.550717735591581,GPCRfeats_AlphaMissense,0.9647310140459622,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+531,0.832032587999986,GPCRfeats_AlphaMissense,0.8855668680610762,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+532,0.401717975403719,GPCRfeats_AlphaMissense,0.6471223375018953,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+533,0.240453904285509,GPCRfeats_AlphaMissense,0.741948228887868,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+534,0.357451432620048,GPCRfeats_AlphaMissense,0.883375993931221,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+535,0.11854654875461,GPCRfeats_AlphaMissense,0.4393224267057342,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+536,0.171453215220112,GPCRfeats_AlphaMissense,0.59116264707416,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+537,0.217998363302301,GPCRfeats_AlphaMissense,0.4911706275426858,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+538,0.108647000453015,GPCRfeats_AlphaMissense,0.4344687185152418,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+539,0.0135500157530303,GPCRfeats_AlphaMissense,0.16806885705879626,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+540,0.371794241028635,GPCRfeats_AlphaMissense,0.3459469709351383,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+541,0.177248629762639,GPCRfeats_AlphaMissense,0.38057217555968303,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+542,0.421620670029755,GPCRfeats_AlphaMissense,0.41406125154461315,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+543,0.140465744366657,GPCRfeats_AlphaMissense,0.6480649871781005,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+544,0.443960845774636,GPCRfeats_AlphaMissense,0.6607407589294058,58,test,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+545,0.550717735591581,AlphaMissense,0.9857,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+546,0.832032587999986,AlphaMissense,0.9965,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+547,0.401717975403719,AlphaMissense,0.9223,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+548,0.240453904285509,AlphaMissense,0.9665,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+549,0.357451432620048,AlphaMissense,0.9923,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+550,0.11854654875461,AlphaMissense,0.9113,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+551,0.171453215220112,AlphaMissense,0.7827,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+552,0.217998363302301,AlphaMissense,0.9411,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+553,0.108647000453015,AlphaMissense,0.8324,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+554,0.0135500157530303,AlphaMissense,0.3217,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+555,0.371794241028635,AlphaMissense,0.6627,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+556,0.177248629762639,AlphaMissense,0.5052,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+557,0.421620670029755,AlphaMissense,0.5694,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+558,0.140465744366657,AlphaMissense,0.9484,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+559,0.443960845774636,AlphaMissense,0.9727,58,test,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+560,0.550717735591581,GPCRfeats,0.9839772272404907,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+561,0.832032587999986,GPCRfeats,0.8497080902598301,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+562,0.401717975403719,GPCRfeats,0.5073821762304732,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+563,0.240453904285509,GPCRfeats,0.3969827724257369,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+564,0.357451432620048,GPCRfeats,0.8497080902598301,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+565,0.11854654875461,GPCRfeats,0.0,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+566,0.171453215220112,GPCRfeats,0.3659514886815953,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+567,0.217998363302301,GPCRfeats,0.14736299276298337,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+568,0.108647000453015,GPCRfeats,0.14736299276298337,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+569,0.0135500157530303,GPCRfeats,0.14736299276298337,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+570,0.371794241028635,GPCRfeats,0.14736299276298337,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+571,0.177248629762639,GPCRfeats,0.28410975851416426,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+572,0.421620670029755,GPCRfeats,0.28410975851416426,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+573,0.140465744366657,GPCRfeats,0.4314727512771476,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+574,0.443960845774636,GPCRfeats,0.4314727512771476,58,test,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+575,0.401717975403719,REVEL,0.297,57,test,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+576,0.240453904285509,REVEL,0.612,57,test,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+577,0.11854654875461,REVEL,0.496,57,test,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+578,0.177248629762639,REVEL,0.202,57,test,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+579,0.421620670029755,REVEL,0.362,57,test,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+580,0.550717735591581,PolyPhen2,0.999,51,test,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+581,0.401717975403719,PolyPhen2,0.255,51,test,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+582,0.240453904285509,PolyPhen2,0.995,51,test,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+583,0.11854654875461,PolyPhen2,0.999,51,test,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+584,0.171453215220112,PolyPhen2,1.0,51,test,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+585,0.217998363302301,PolyPhen2,0.712,51,test,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+586,0.371794241028635,PolyPhen2,0.68,51,test,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+587,0.177248629762639,PolyPhen2,0.991,51,test,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+588,0.421620670029755,PolyPhen2,0.986,51,test,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+589,0.140465744366657,PolyPhen2,0.997,51,test,PolyPhen2,0.5700597134007807,51,0.4618921882758489,61,"PolyPhen2
+train r = 0.570, n = 51
+all   r = 0.462, n = 61"
+590,0.401717975403719,CADD_PHRED,0.0,51,test,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+591,0.240453904285509,CADD_PHRED,0.5522388059701492,51,test,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+592,0.11854654875461,CADD_PHRED,1.0,51,test,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+593,0.177248629762639,CADD_PHRED,0.46268656716417883,51,test,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+594,0.421620670029755,CADD_PHRED,0.4477611940298508,51,test,CADD_PHRED,0.5322287977155754,51,0.45635436268151536,56,"CADD_PHRED
+train r = 0.532, n = 51
+all   r = 0.456, n = 56"
+595,0.550717735591581,SIFT,0.0,51,test,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+596,0.401717975403719,SIFT,0.0,51,test,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+597,0.240453904285509,SIFT,0.0,51,test,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+598,0.11854654875461,SIFT,0.0,51,test,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+599,0.171453215220112,SIFT,0.0,51,test,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+600,0.217998363302301,SIFT,0.01,51,test,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+601,0.371794241028635,SIFT,0.03,51,test,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+602,0.177248629762639,SIFT,0.0,51,test,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+603,0.421620670029755,SIFT,0.0,51,test,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+604,0.140465744366657,SIFT,0.0,51,test,SIFT,-0.4082070486592513,51,-0.3550326482131483,61,"SIFT
+train r = -0.408, n = 51
+all   r = -0.355, n = 61"
+605,0.477,GPCRfeats_AlphaMissense_REVEL,0.2836761643754618,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+606,0.504,GPCRfeats_AlphaMissense_REVEL,0.4913898184068105,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+607,0.482,GPCRfeats_AlphaMissense_REVEL,0.5139268312536605,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+608,0.444,GPCRfeats_AlphaMissense_REVEL,0.587254566511824,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+609,0.283,GPCRfeats_AlphaMissense_REVEL,0.6669873446308255,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+610,0.359,GPCRfeats_AlphaMissense_REVEL,0.2528294149482091,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+611,0.294,GPCRfeats_AlphaMissense_REVEL,0.18768611636183968,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+612,0.228,GPCRfeats_AlphaMissense_REVEL,0.24129650781540773,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+613,0.35,GPCRfeats_AlphaMissense_REVEL,0.27581856020002393,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+614,0.359,GPCRfeats_AlphaMissense_REVEL,0.3203649104289369,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+615,0.251,GPCRfeats_AlphaMissense_REVEL,0.21238869692358245,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+616,0.283,GPCRfeats_AlphaMissense_REVEL,0.5168815403695911,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+617,0.272,GPCRfeats_AlphaMissense_REVEL,0.05880986403555452,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+618,0.258,GPCRfeats_AlphaMissense_REVEL,0.1252593941375736,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+619,0.282,GPCRfeats_AlphaMissense_REVEL,0.1874846682023148,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+620,0.162,GPCRfeats_AlphaMissense_REVEL,0.18211806395981445,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+621,0.201,GPCRfeats_AlphaMissense_REVEL,0.06695617219950258,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+622,0.227,GPCRfeats_AlphaMissense_REVEL,0.20906480229142135,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+623,0.183,GPCRfeats_AlphaMissense_REVEL,0.15641128959559664,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+624,0.127,GPCRfeats_AlphaMissense_REVEL,0.43819587847537966,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+625,0.192,GPCRfeats_AlphaMissense_REVEL,0.23445027471080912,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+626,0.085,GPCRfeats_AlphaMissense_REVEL,0.0,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+627,0.182,GPCRfeats_AlphaMissense_REVEL,0.211633266325364,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+628,0.122,GPCRfeats_AlphaMissense_REVEL,0.31708679837787773,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+629,0.069,GPCRfeats_AlphaMissense_REVEL,0.24728959056127398,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+630,0.136,GPCRfeats_AlphaMissense_REVEL,0.25743754159734156,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+631,0.117,GPCRfeats_AlphaMissense_REVEL,0.346218525674619,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+632,0.126,GPCRfeats_AlphaMissense_REVEL,0.04870292971257708,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+633,0.11,GPCRfeats_AlphaMissense_REVEL,0.044023338600162984,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+634,0.06,GPCRfeats_AlphaMissense_REVEL,0.3609017730745468,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+635,0.119,GPCRfeats_AlphaMissense_REVEL,0.19982336797321584,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+636,0.065,GPCRfeats_AlphaMissense_REVEL,0.15537886777803148,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+637,0.041,GPCRfeats_AlphaMissense_REVEL,0.16567790493374274,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+638,0.064,GPCRfeats_AlphaMissense_REVEL,0.17056302280222194,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+639,0.017,GPCRfeats_AlphaMissense_REVEL,0.31519822188233165,58,wooten,loo_prediction_norm_AlphaMissense_REVEL,0.8581218410391972,58,0.7661464889631724,108,"GPCRfeats_AlphaMissense_REVEL
+train r = 0.858, n = 58
+all   r = 0.766, n = 108"
+640,0.477,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+641,0.504,GPCRfeats_REVEL,0.38020178112648756,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+642,0.482,GPCRfeats_REVEL,0.38020178112648756,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+643,0.444,GPCRfeats_REVEL,0.6262258747393569,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+644,0.283,GPCRfeats_REVEL,0.6218006922088375,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+645,0.359,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+646,0.294,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+647,0.228,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+648,0.35,GPCRfeats_REVEL,0.25418840673743687,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+649,0.359,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+650,0.251,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+651,0.283,GPCRfeats_REVEL,0.5617925179840055,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+652,0.272,GPCRfeats_REVEL,0.0783889476791513,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+653,0.258,GPCRfeats_REVEL,0.1908046390383557,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+654,0.282,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+655,0.162,GPCRfeats_REVEL,0.19445449354724703,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+656,0.201,GPCRfeats_REVEL,0.10873305645985595,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+657,0.227,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+658,0.183,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+659,0.127,GPCRfeats_REVEL,0.3815764976949257,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+660,0.192,GPCRfeats_REVEL,0.2608322315050384,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+661,0.085,GPCRfeats_REVEL,0.0,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+662,0.182,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+663,0.122,GPCRfeats_REVEL,0.38020178112648756,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+664,0.069,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+665,0.136,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+666,0.117,GPCRfeats_REVEL,0.24528557740484572,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+667,0.126,GPCRfeats_REVEL,0.1077511409799733,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+668,0.11,GPCRfeats_REVEL,0.07586027194742592,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+669,0.06,GPCRfeats_REVEL,0.38020178112648756,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+670,0.119,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+671,0.065,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+672,0.041,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+673,0.064,GPCRfeats_REVEL,0.2193285596909574,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+674,0.017,GPCRfeats_REVEL,0.38020178112648756,58,wooten,loo_prediction_norm_REVEL,0.8461369180243117,58,0.7661346459832471,108,"GPCRfeats_REVEL
+train r = 0.846, n = 58
+all   r = 0.766, n = 108"
+675,0.477,GPCRfeats_AlphaMissense,0.38956521309150904,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+676,0.504,GPCRfeats_AlphaMissense,0.6041520920126404,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+677,0.482,GPCRfeats_AlphaMissense,0.6508385764464604,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+678,0.444,GPCRfeats_AlphaMissense,0.4616409462325329,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+679,0.283,GPCRfeats_AlphaMissense,0.6329464377193093,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+680,0.359,GPCRfeats_AlphaMissense,0.2786558369467274,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+681,0.294,GPCRfeats_AlphaMissense,0.14370842328159636,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+682,0.228,GPCRfeats_AlphaMissense,0.25476487619735366,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+683,0.35,GPCRfeats_AlphaMissense,0.28958992896938507,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+684,0.359,GPCRfeats_AlphaMissense,0.41855879923891204,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+685,0.251,GPCRfeats_AlphaMissense,0.19488098331464374,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+686,0.283,GPCRfeats_AlphaMissense,0.48097970871489343,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+687,0.272,GPCRfeats_AlphaMissense,0.03208065690145173,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+688,0.258,GPCRfeats_AlphaMissense,0.013875536155749855,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+689,0.282,GPCRfeats_AlphaMissense,0.14329111392352867,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+690,0.162,GPCRfeats_AlphaMissense,0.2210099376367656,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+691,0.201,GPCRfeats_AlphaMissense,0.006885604408116471,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+692,0.227,GPCRfeats_AlphaMissense,0.18799537890652726,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+693,0.183,GPCRfeats_AlphaMissense,0.07892114544159137,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+694,0.127,GPCRfeats_AlphaMissense,0.49205236570171396,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+695,0.192,GPCRfeats_AlphaMissense,0.23738932994092146,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+696,0.085,GPCRfeats_AlphaMissense,0.008919987528696337,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+697,0.182,GPCRfeats_AlphaMissense,0.19331607322188998,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+698,0.122,GPCRfeats_AlphaMissense,0.24307516994459336,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+699,0.069,GPCRfeats_AlphaMissense,0.2671798295998667,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+700,0.136,GPCRfeats_AlphaMissense,0.2882017885125253,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+701,0.117,GPCRfeats_AlphaMissense,0.4297353584313409,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+702,0.126,GPCRfeats_AlphaMissense,0.004851221287536605,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+703,0.11,GPCRfeats_AlphaMissense,0.004955548627053524,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+704,0.06,GPCRfeats_AlphaMissense,0.33383995532431043,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+705,0.119,GPCRfeats_AlphaMissense,0.16885131210517312,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+706,0.065,GPCRfeats_AlphaMissense,0.07678243498149459,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+707,0.041,GPCRfeats_AlphaMissense,0.09811737591270395,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+708,0.064,GPCRfeats_AlphaMissense,0.10823712784584484,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+709,0.017,GPCRfeats_AlphaMissense,0.23916289471270902,58,wooten,loo_prediction_norm_AlphaMissense,0.8365604265620186,58,0.7181327316585774,108,"GPCRfeats_AlphaMissense
+train r = 0.837, n = 58
+all   r = 0.718, n = 108"
+710,0.477,AlphaMissense,0.6562,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+711,0.504,AlphaMissense,0.8767,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+712,0.482,AlphaMissense,0.9662,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+713,0.444,AlphaMissense,0.6035,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+714,0.283,AlphaMissense,0.9319,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+715,0.359,AlphaMissense,0.5337,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+716,0.294,AlphaMissense,0.275,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+717,0.228,AlphaMissense,0.4879,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+718,0.35,AlphaMissense,0.3803,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+719,0.359,AlphaMissense,0.8019,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+720,0.251,AlphaMissense,0.3731,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+721,0.283,AlphaMissense,0.3471,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+722,0.272,AlphaMissense,0.1306,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+723,0.258,AlphaMissense,0.0957,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+724,0.282,AlphaMissense,0.2742,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+725,0.162,AlphaMissense,0.1422,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+726,0.201,AlphaMissense,0.0823,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+727,0.227,AlphaMissense,0.3599,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+728,0.183,AlphaMissense,0.1508,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+729,0.127,AlphaMissense,0.6618,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+730,0.192,AlphaMissense,0.1736,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+731,0.085,AlphaMissense,0.0862,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+732,0.182,AlphaMissense,0.3701,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+733,0.122,AlphaMissense,0.1845,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+734,0.069,AlphaMissense,0.5117,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+735,0.136,AlphaMissense,0.552,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+736,0.117,AlphaMissense,0.6795,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+737,0.126,AlphaMissense,0.0784,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+738,0.11,AlphaMissense,0.0786,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+739,0.06,AlphaMissense,0.3585,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+740,0.119,AlphaMissense,0.3232,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+741,0.065,AlphaMissense,0.1467,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+742,0.041,AlphaMissense,0.1876,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+743,0.064,AlphaMissense,0.207,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+744,0.017,AlphaMissense,0.177,58,wooten,AlphaMissense,0.754192115319655,58,0.5955239339578619,108,"AlphaMissense
+train r = 0.754, n = 58
+all   r = 0.596, n = 108"
+745,0.477,GPCRfeats,0.3743382641102475,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+746,0.504,GPCRfeats,0.3499387526602884,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+747,0.482,GPCRfeats,0.3499387526602884,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+748,0.444,GPCRfeats,0.3499387526602884,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+749,0.283,GPCRfeats,0.3499387526602884,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+750,0.359,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+751,0.294,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+752,0.228,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+753,0.35,GPCRfeats,0.19440701252843187,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+754,0.359,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+755,0.251,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+756,0.283,GPCRfeats,0.6340485111744527,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+757,0.272,GPCRfeats,0.0,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+758,0.258,GPCRfeats,0.0,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+759,0.282,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+760,0.162,GPCRfeats,0.3499387526602884,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+761,0.201,GPCRfeats,0.0,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+762,0.227,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+763,0.183,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+764,0.127,GPCRfeats,0.3499387526602884,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+765,0.192,GPCRfeats,0.3499387526602884,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+766,0.085,GPCRfeats,0.0,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+767,0.182,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+768,0.122,GPCRfeats,0.3499387526602884,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+769,0.069,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+770,0.136,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+771,0.117,GPCRfeats,0.1283392089269038,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+772,0.126,GPCRfeats,0.13381784891794632,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+773,0.11,GPCRfeats,0.0,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+774,0.06,GPCRfeats,0.3499387526602884,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+775,0.119,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+776,0.065,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+777,0.041,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+778,0.064,GPCRfeats,0.14736299276298337,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+779,0.017,GPCRfeats,0.3499387526602884,58,wooten,loo_prediction_norm_gpcr,0.725557261483874,58,0.67541749877567,108,"GPCRfeats
+train r = 0.726, n = 58
+all   r = 0.675, n = 108"
+780,0.444,REVEL,0.751,57,wooten,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+781,0.283,REVEL,0.744,57,wooten,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+782,0.272,REVEL,0.184,57,wooten,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+783,0.162,REVEL,0.068,57,wooten,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+784,0.201,REVEL,0.232,57,wooten,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+785,0.127,REVEL,0.364,57,wooten,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+786,0.192,REVEL,0.173,57,wooten,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+787,0.085,REVEL,0.036,57,wooten,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+788,0.117,REVEL,0.309,57,wooten,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+789,0.126,REVEL,0.135,57,wooten,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"
+790,0.11,REVEL,0.18,57,wooten,REVEL,0.7215637696857322,57,0.6762049732266191,73,"REVEL
+train r = 0.722, n = 57
+all   r = 0.676, n = 73"

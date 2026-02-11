@@ -1,19 +1,28 @@
+#####################################################
+# Compute shortest pathways for WT MDs              # 
+#####################################################
+
 ###############################
-
-
-# check XXX variables
-
-
 # To run this file:
-# cd /data/gpcr/mlopez/software/shortest_pathways
-# conda activate /data/gpcr/shared/Alloviz_modified_env/alloviz
+# alloviz should be installed and its env activated
+# -> Calculate the shortest paths connecting the ligand to the intracellular sinks in our WT MDs, and the contact frequencies among those paths
+
+# Edit XXX variables:
+# - Number of shortest paths to calculate
+# - Sinks to use (depending on the class of the GPCR)
+# - Paths to input (MD files) and output files 
+# Ex. use:
 # python3 allos_paths_togdp.py --pdbid ['6X18']
+
+# Outputs:
+# 1) csv with paths
+# 2) csv with contact frequencies
 ###############################
 
 
-###############################
+###################################
 # 1. IMPORT PACKAGES AND FUNCTIONS
-###############################
+###################################
 
 # Others
 from gpcr_functions import create_labelfile
