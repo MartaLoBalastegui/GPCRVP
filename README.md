@@ -15,12 +15,41 @@ The best performing model, GPCRvp, combines GPCR-specific features with REVEL an
   - `outputs/` : results and intermediate files (feature tables, predictions)
 
 - `code/` : analysis scripts and notebooks
+  - `MV_system_build.py` : builds GPCR-ligand-Gprotein systems with mutations using CHARMM and HTMD
   - `allosteric_network.py` : for allosteric network feature computation
   - `ligand_gprot_contacts.py`, `contacts.sh` : for ligad/Gprot and global/local conectivity features computation
   - `extract_features.py` : final feature extraction utilities
   - `LOOCV_optimization.ipynb` : notebook performing LOOCV optimization and evaluation of internal and external datasets.
   - `new_prediction.ipynb` : notebook computing the prediction for human observed GLP1R MVs.
 
+## MV System Building
+
+`code/MV_system_build.py` introduces mutations into a GPCR-ligand-Gprotein system solvated, ionized and embedded in a membrane using CHARMM.
+
+### Input Requirements
+
+1. **Mutation file** (`mutations.pkl`): Dictionary with keys:
+   - `"residues"`: list of residue names (e.g., `["ALA"]`)
+   - `"positions"`: list of positions (e.g., `["92"]`)
+   - `"originals"`: list of original residues (e.g., `["ASP"]`)
+
+2. **System components** (PDB files):
+   - `gpcr.pdb`: protein structure
+   - `memb.pdb`: membrane
+   - `waters_part*.pdb`: solvent (split into multiple files if >10,000 waters)
+   - `lig.pdb`: ligand
+   - `gprot*.pdb`: G-protein subunits
+
+3. **CHARMM topologies and parameters**: Available from https://www.charmm.org/charmm-gui/downloads/
+
+### Usage
+
+Edit the following variables in `MV_system_build.py`:
+- `inputPath`: path to `mutations.pkl`
+- `inputs_path`: path to input PDB files
+- `output_path`: output directory for built systems
+- `topparpath`: path to CHARMM topology and parameter files
+- Residue range filter (default: 31-426, for PDB:6X18 GLP1R-GLP1-Gs)
 
 
 ## Quick usage
@@ -43,8 +72,6 @@ To compute GPCRvp on a set of mutants:
 - The output path for the final pkl and csv files where the final features of each MV will be stored
 
 4. Compute new predictions following `code/new_prediction.ipynb` using model optimized in Optimization performed in `code/LOOCV_optimization.ipynb` 
-
-
 
 
 ## Dependencies
